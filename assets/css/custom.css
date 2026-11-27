@@ -677,6 +677,53 @@ a:hover {
   color: #ffffff;
 }
 
+/*Būsenos pasirinkimas kortelėje*/
+.elementas-duomenys {
+  align-items: center;
+}
+
+.elementas-duomenys label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+}
+
+.busenos-pasirinkimas {
+  padding: 0.15rem 0.4rem;
+  border: 1px solid color-mix(in srgb, var(--spalva), transparent 50%);
+  border-radius: 2px;
+  background: #0e171c;
+  color: var(--spalva);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.busenos-pasirinkimas:hover,
+.busenos-pasirinkimas:focus {
+  border-color: var(--spalva);
+  outline: none;
+}
+
+.busenos-pasirinkimas option {
+  background: #0e171c;
+  color: #ffffff;
+}
+
+/*Tuščias stulpelis*/
+.grandine-elementai:has(.tuscia-grandine)::before {
+  display: none;
+}
+
+.tuscia-grandine {
+  margin: 0;
+  padding: 0.75rem 0;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: #6f8794;
+}
+
 /*Žymėjimai*/
 .zymejimai h3 {
   margin: 0 0 0.75rem;
@@ -788,6 +835,7 @@ a:hover {
 
 .xp-juosta-uzpildas {
   height: 100%;
+  transition: width 0.4s ease;
   background: repeating-linear-gradient(90deg, var(--atlikta) 0 14px, transparent 14px 18px);
 }
 
