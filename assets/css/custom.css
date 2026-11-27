@@ -954,3 +954,143 @@ a:hover {
     animation: none;
   }
 }
+
+
+/*Kontaktų forma*/
+.contact .contact-form .form-label {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: #cfdde6;
+}
+
+.contact .contact-form .form-label strong {
+  margin-left: 0.35rem;
+  color: #2bc4b4;
+}
+
+.contact .contact-form .form-range::-webkit-slider-thumb {
+  background-color: #2bc4b4;
+}
+
+.contact .contact-form .form-range::-moz-range-thumb {
+  background-color: #2bc4b4;
+}
+
+.contact .contact-form .form-range::-webkit-slider-runnable-track {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.contact .contact-form .form-range::-moz-range-track {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+
+/*Kontaktinė informacija*/
+.contact .info-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact .info-box h3 {
+  margin-bottom: 0;
+}
+
+.contact .info-item {
+  flex: 1;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.contact .info-item .icon-box {
+  background-color: rgba(43, 196, 180, 0.12);
+}
+
+.contact .info-item .icon-box i {
+  color: #2bc4b4;
+}
+
+
+/*Formos rezultatai*/
+.formos-rezultatai {
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  border-left: 4px solid #2bc4b4;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.contact .contact-form .formos-rezultatai p {
+  margin-bottom: 0.4rem;
+  color: #cfdde6;
+}
+
+.contact .contact-form .formos-rezultatai .vidurkis {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-weight: 600;
+  color: #2bc4b4;
+}
+
+.formos-rezultatai:empty {
+  display: none;
+}
+
+/*Klaidų pranešimai*/
+.klaidos-tekstas {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: #ff8a8a;
+}
+
+.klaidos-tekstas:empty {
+  display: none;
+}
+
+.contact .contact-form .form-control.klaidingas,
+.contact .contact-form .form-control.klaidingas:focus {
+  border-color: #ff8a8a;
+}
+
+.contact .contact-form .form-control.teisingas {
+  border-color: #2bc4b4;
+}
+
+/*Formos mygtukai*/
+.formos-mygtukai {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.contact .contact-form .btn.btn-siusti {
+  background: linear-gradient(135deg, #1173a8, #0a7d72);
+  color: #ffffff;
+  border: none;
+}
+
+.contact .contact-form .btn.btn-siusti:hover {
+  filter: brightness(1.15);
+}
+
+.contact .contact-form .btn.btn-siusti:disabled {
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.45);
+  opacity: 1;
+  filter: none;
+  cursor: not-allowed;
+  pointer-events: auto;
+}
+
+.contact .contact-form .btn.btn-isvalyti {
+  background: transparent;
+  color: #cfdde6;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.contact .contact-form .btn.btn-isvalyti:hover {
+  border-color: #2bc4b4;
+  color: #2bc4b4;
+}
